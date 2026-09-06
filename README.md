@@ -6,7 +6,7 @@ Video: https://drive.google.com/drive/folders/1GJbCzRJKc9yvQLRT8WiiImZANIEdItOt?
 
 
 The goal of this project is to design and implement a decentralized ticketing system using blockchain technology. The system allow users to create events, sell tickets, and verify ownership of tickets in a decentralized manner, reducing fraud and eliminating the need for intermediaries.
-Note: if you would like to have a party while making your tades feel free to right click inspect and go to audio background div to change the default setting.(removed mute=1 in parameters on souce of <div class="videobackgound">)
+Note: if you would like to have a party while making your tades feel free to right click inspect and go to audio background div to change the default setting.(removed mute=1 in parameters on souce of \<div class="video-backgound"\>)
 
 
 ## Project Requirements
