@@ -1,0 +1,11 @@
+{
+    "name": "My Test NFT #4",
+    "description": "A simple test NFT.",
+    "image": "ipfs://bafkreihmoykvtz4vhzdenfsabm3difrjcwnpga3xqtdct2lh3vyeqax4ou",
+    "attributes": [
+      {
+        "trait_type": "Property",
+        "value": "Test Value"
+      }
+    ]
+  }
