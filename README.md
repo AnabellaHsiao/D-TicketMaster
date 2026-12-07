@@ -72,7 +72,7 @@ Note: if you would like to have a party while making your tades feel free to rig
 8. The code is uploaded to the course Github in 2 folders: Frontend and SmartContracts.
 9. A smart contract plan is uploaded to the repo. Follow the format shown in the example below.
 ## Pipeline
-
+![Transaction Pipeline](./diagram.png)
 ## Tech Stack 
 
 Frontend:
