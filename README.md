@@ -63,16 +63,15 @@ Note: if you would like to have a party while making your tades feel free to rig
 ## Criteria
 
 1. App can handle [Metamask](https://metamask.io/) account changes, and detect if the user is on the correct network
-2. The smart contracts must be developed using the Tech Stack specified in the later slides.
-3. The Solidity code must be fully documented following [Natspec](https://docs.soliditylang.org/en/latest/natspec-format.html).
-4. The smart contracts must be tested with written test cases with clear documentation. Make sure there are no security flaws and code is gas optimized.
-5. The Smart Contracts should be deployed on a [BuildBear](BuildBear) network and code is verified. The Explorer links to the contracts should be added to the ReadMe.
-6. The frontend code should be Web3 focused and is an organized UI. Take design inspiration from [Opensea](https://opensea.io/), [Uniswap](https://app.uniswap.org/swap) and [TicketMaster](https://www.ticketmaster.ca/). You don't need to copy all the functionalities, just keep the frontend simple and neat. Try to auction, sell and buy an item from Opensea testnet before you begin.
-7. The website should be deployed. You can deploy on [Netlify](https://docs.netlify.com/get-started/), [Vercel](https://vercel.com/) or any other cloud provider. The URL should be in the ReadMe.
-8. The code should be uploaded to the course Github in 2 folders: Frontend and SmartContracts.
-9. A smart contract plan should be uploaded to the repo. Follow the format shown in the example below. **The example is unrelated to this assignment.**
-
-![example here](./media/example.png). 
+2. The smart contracts are developed using the Tech Stack specified.
+3. The Solidity code is fully documented following [Natspec](https://docs.soliditylang.org/en/latest/natspec-format.html).
+4. The smart contracts are tested with written test cases with clear documentation. Make sure there are no security flaws and code is gas optimized.
+5. The Smart Contracts are deployed on a [BuildBear](BuildBear) network and code is verified. The Explorer links to the contracts are in ReadMe.
+6. The frontend code is Web3 focused and is an organized UI. Take design inspiration from [Opensea](https://opensea.io/), [Uniswap](https://app.uniswap.org/swap) and [TicketMaster](https://www.ticketmaster.ca/). 
+7. The website is deployed. You can deploy on [Netlify](https://docs.netlify.com/get-started/), [Vercel](https://vercel.com/) or any other cloud provider. The URL should be in the ReadMe.
+8. The code is uploaded to the course Github in 2 folders: Frontend and SmartContracts.
+9. A smart contract plan is uploaded to the repo. Follow the format shown in the example below.
+## Pipeline
 
 ## Tech Stack 
 
